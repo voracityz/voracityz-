@@ -1,0 +1,7 @@
+diffusers>=0.43,<0.44
+transformers>=5.27,<6
+accelerate>=1.16,<2
+bitsandbytes>=0.51,<1
+ftfy>=6.3,<7
+imageio>=2.39,<3
+imageio-ffmpeg>=0.6
