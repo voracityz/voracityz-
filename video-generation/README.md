@@ -7,7 +7,7 @@
 - Linux, or Windows with WSL2 (run everything inside WSL2)
 - An NVIDIA GPU with a working driver (`nvidia-smi` should list it). The Wan authors quote about 8 GB of VRAM for this model; more gives you headroom.
 - Python 3.11 or newer with `venv`
-- Tens of GB of free disk space for packages and model weights
+- About 45 GB of free disk space: the model weights are a 29 GB download on first use, plus the Python packages
 
 Macs and AMD GPUs are not supported by this notebook. Use a hosted Colab GPU instead.
 
